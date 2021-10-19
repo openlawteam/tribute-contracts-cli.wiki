@@ -8,9 +8,9 @@ This tutorial will guide you to update the voting period DAO configuration using
 > git checkout release-v0.1.1
 
 
-### Add the RED DAO contracts to `tribute-contracts-cli/contracts.js`
+### Add the DAO contracts to `tribute-contracts-cli/contracts.js`
 
-Create the `contracts.js` file in the root of tribute-contracts-cli, and add the following RED DAO contract addresses:
+Create the `contracts.js` file in the root of tribute-contracts-cli, and add the following DAO contract addresses:
 
 ```
 const contracts = {
@@ -41,8 +41,6 @@ SNAPSHOT_HUB_SPACE=
 SNAPSHOT_HUB_API_URL=
 INFURA_KEY=
 ```
-
-
 
 ### Create the configuration proposal
 
